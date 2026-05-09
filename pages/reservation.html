@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- css Link Start  -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- css Link End -->
+</head>
+
+<body>
+    <!-- Navbar part Start  -->
+    <section>
+        <div class="container">
+            <div class="row justify-content-between">
+                <div class="col-auto d-flex gap-4">
+                    <p>abcd@email.com</p>
+                    <p>01723456789</p>
+                    <span id="Time"></span>
+                </div>
+                <div class="col-auto d-flex gap-5">
+                    <p>Reservation</p>
+                    <p>Login</p>
+                    <p>Register</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container">
+                <a class="navbar-brand" href="#">Navbar</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="/index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/menu.html">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/dishdetails.html">Dish Details</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/reservation.html">Reservation</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/signup.html">Signup</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/login.html">Login</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </section>
+    <!-- Navbar part End  -->
+    <!-- breadcumb section start  -->
+    <section>
+        <div class="container">
+            <div class="row">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item active" aria-current="page">Home</li>
+                    </ol>
+                </nav>
+
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="#">Home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Library</li>
+                    </ol>
+                </nav>
+
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="#">Home</a></li>
+                        <li class="breadcrumb-item"><a href="#">Library</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Data</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+    </section>
+    <!-- breadcumbv section End  -->
+    <section>
+        <div class="container">
+            <div class="row">
+                <form>
+                    <div class="form-group">
+                        <label for="exampleInputEmail1">Name</label>
+                        <input type="Text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+                            placeholder="Enter email">
+                    </div>
+                    <div class="form-group">
+                        <label for="exampleInputEmail1">Email address</label>
+                        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+                            placeholder="Enter email">
+                        <small id="emailHelp" class="form-text text-muted">We'll never share your email with anyone
+                            else.</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="exampleInputEmail1">Number of Guest</label>
+                        <input type="number" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+                            placeholder="Enter email">
+                    </div>
+                    <div class="form-group">
+                        <label for="exampleInputEmail1">Date</label>
+                        <input type="number" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+                            placeholder="Enter email">
+                    </div>
+                    <div class="form-group">
+                        <label for="exampleInputPassword1">Password</label>
+                        <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password">
+                    </div>
+                    <div class="form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- footer Start  -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container text-center text-md-start">
+            <div class="row text-center text-md-start">
+                <!-- Restaurant Info -->
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Green Vail Restaurent</h5>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus non aliquid voluptatibus numquam
+                        vitae maxime atque neque vero itaque, necessitatibus natus nobis ex, quod at tempore possimus
+                        facere quam provident?</p>
+                </div>
+                <!-- Quick Links -->
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h6 class="text-uppercase mb-4 font-weight-bold text-warning">Menu</h6>
+                    <p><a href="#" class="text-white" style="text-decoration: none;">Dish Details</a></p>
+                    <p><a href="#" class="text-white" style="text-decoration: none;">Reservation</a></p>
+                    <p><a href="#" class="text-white" style="text-decoration: none;">Signup</a></p>
+                    <p><a href="#" class="text-white" style="text-decoration: none;">Login</a></p>
+                </div>
+                <!-- Timing -->
+                <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h6 class="text-uppercase mb-4 font-weight-bold text-warning">Hours</h6>
+                    <p>Mon - Fri: 10am - 10pm</p>
+                    <p>Sat: 11am - 11pm</p>
+                    <p>Sun: 12pm - 9pm</p>
+                </div>
+                <!-- Social Media & Contact -->
+                <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h6 class="text-uppercase mb-4 font-weight-bold text-warning">Follow Us</h6>
+                    <a href="#" class="btn btn-primary btn-floating m-1" style="background-color: #3b5998;"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="btn btn-primary btn-floating m-1" style="background-color: #ac2bac;"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="#" class="btn btn-primary btn-floating m-1" style="background-color: #55acee;"><i
+                            class="fab fa-twitter"></i></a>
+                    <p class="mt-3"><i class="fas fa-home mr-3"></i> Green Road , Dhaka-1205</p>
+                </div>
+            </div>
+            <hr class="mb-4">
+            <!-- Copyright -->
+            <div class="row align-items-center">
+                <div class="col-md-7 col-lg-8">
+                    <p class="text-center text-md-start">© 2026 Copyright:
+                        <a href="#" style="text-decoration: none;">
+                            <strong class="text-warning">GreenVail.com</strong>
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Script Link Start  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+    <!-- Script Link End -->
+
+</body>
+
+</html>
